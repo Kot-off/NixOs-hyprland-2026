@@ -1,4 +1,3 @@
-```markdown
 # 🚀 NixOS + Hyprland — Умная сборка 2026
 
 Современная, лёгкая и производительная сборка NixOS с оконным менеджером Hyprland. Автоматически адаптируется под ваше железо (Intel/AMD/NVIDIA, ноутбук/десктоп, HiDPI).
@@ -38,8 +37,6 @@ wget https://channels.nixos.org/nixos-unstable/latest-nixos-minimal-x86_64-linux
 
 # Запись на USB (Linux)
 sudo dd if=latest-nixos-minimal-x86_64-linux.iso of=/dev/sdX bs=4M status=progress && sync
-
-# Windows/macOS: используйте BalenaEtcher или Rufus
 ```
 
 ### 2. Настройка BIOS/UEFI
