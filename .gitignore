@@ -1,0 +1,34 @@
+# Сгенерированные Nix файлы
+result
+result-*
+*.qcow2
+*.img
+
+# Временные файлы
+*~
+*.swp
+*.swo
+.gc-roots
+
+# Dev окружение
+.direnv
+.envrc
+
+# Секреты и локальные настройки
+local.nix
+secrets.nix
+*.age
+*.gpg
+
+# Кэш и системные файлы
+.cache
+__pycache__
+.DS_Store
+Thumbs.db
+
+# Рабочие пространства
+*.code-workspace
+
+# Большие файлы
+iso/
+downloads/
